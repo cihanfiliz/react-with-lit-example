@@ -1,19 +1,25 @@
 /* Genel uygulama konteyneri */
 .App {
+  min-height: 100vh;
+  width: 100vw;
+  box-sizing: border-box;
+  background-color: #f0f2f5;
+  margin: 0;
+  padding: 0;
   text-align: center;
 }
 
 /* Üst başlık alanı */
 .App-header {
-  background-color: #f0f2f5; /* Açık gri arkaplan */
+  width: 100%;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   font-size: calc(10px + 2vmin);
-  color: #1f2937; /* Koyu metin rengi */
-  padding: 2rem;
+  color: #1f2937;
+  background-color: transparent; /* Arka planı sadece .App'ta tutmak için */
 }
 
 /* Kartların içinde durduğu konteyner */

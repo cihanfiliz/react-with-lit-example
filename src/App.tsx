@@ -69,7 +69,7 @@ function App() {
               avatar={user.avatar}
             >
               {/* This content will be placed in component's <slot> */}
-              <p>Role: {user.role}</p>
+              <p title={"Role: " + user.role}>Role: {user.role}</p>
             </UserCard>
           ))}
         </div>
