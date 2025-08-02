@@ -1,42 +1,45 @@
-#root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
+/* Genel uygulama konteyneri */
+.App {
   text-align: center;
 }
 
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
-}
-
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Üst başlık alanı */
+.App-header {
+  background-color: #f0f2f5; /* Açık gri arkaplan */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: #1f2937; /* Koyu metin rengi */
+  padding: 2rem;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
-  }
+/* Kartların içinde durduğu konteyner */
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start; /* Kartların üstten hizalanması için */
+  gap: 1rem; /* Kartlar arası boşluk */
 }
 
-.card {
-  padding: 2em;
+/* Event mesajının gösterildiği kutu */
+.message-box {
+  background-color: #e0e7ff; /* Açık mavi tonu */
+  border: 1px solid #c7d2fe;
+  border-radius: 8px;
+  padding: 1rem;
+  margin: 2rem 0;
+  min-height: 50px;
+  width: 90%;
+  max-width: 700px;
+  color: #3730a3; /* Koyu mavi metin */
+  font-weight: 500;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
 }
 
-.read-the-docs {
-  color: #888;
+h1 {
+  margin-bottom: 2rem;
 }
